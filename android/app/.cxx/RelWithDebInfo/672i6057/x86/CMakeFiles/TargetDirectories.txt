@@ -1,0 +1,2 @@
+D:/Mohan/sparkle_smart/android/app/.cxx/RelWithDebInfo/672i6057/x86/CMakeFiles/edit_cache.dir
+D:/Mohan/sparkle_smart/android/app/.cxx/RelWithDebInfo/672i6057/x86/CMakeFiles/rebuild_cache.dir
